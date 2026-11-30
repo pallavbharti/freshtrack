@@ -24,3 +24,6 @@ frontend/coverage/
 Thumbs.db
 
 results/candidate_kpis.json
+
+# Kaggle data stays local (competition rules); results are committed instead
+backend/data/real/

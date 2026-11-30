@@ -1,0 +1,115 @@
+{
+  "run_at": "2026-11-30T02:56:03+00:00",
+  "source": "https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data",
+  "input": {
+    "train_csv": "train.csv",
+    "train_rows": 3000888,
+    "train_sha256": "99a1b7f4241821df10fa71f23abdd71c634f71f901e3cab1400c0f0c583f862c"
+  },
+  "subset": {
+    "store": 44,
+    "city": "Quito",
+    "families": [
+      "DAIRY",
+      "BREAD/BAKERY",
+      "PRODUCE",
+      "EGGS",
+      "MEATS",
+      "POULTRY",
+      "SEAFOOD",
+      "DELI"
+    ],
+    "from": "2014-01-01",
+    "to": "2017-08-15",
+    "rows": 10584,
+    "zero_share_pct": 0.54,
+    "closed_days_filled": 3,
+    "file": "backend/data/real/favorita_store44_perishables.csv",
+    "sha256": "f66dd778e2419297152b64cce05401788fda09aab0936b91d02dde6a836f6eee"
+  },
+  "holdout": {
+    "model": {
+      "mae": 186.225,
+      "rmse": 379.404,
+      "wape": 8.33,
+      "mape": 14.04
+    },
+    "naive_lag7": {
+      "mae": 226.738,
+      "rmse": 464.206,
+      "wape": 10.15,
+      "mape": 12.65
+    },
+    "model_as_served": {
+      "mae": 186.336,
+      "rmse": 380.57,
+      "wape": 8.34,
+      "mape": 13.57
+    },
+    "train_rows": 9880,
+    "test_rows": 480,
+    "test_days": 60,
+    "trained_at": "2026-11-30T02:55:41+00:00",
+    "holdout_wape_by_sku": {
+      "BREAD/BAKERY": 8.32,
+      "DAIRY": 7.26,
+      "DELI": 11.17,
+      "EGGS": 10.57,
+      "MEATS": 12.31,
+      "POULTRY": 10.86,
+      "PRODUCE": 7.32,
+      "SEAFOOD": 35.7
+    },
+    "train_fit": {
+      "mae": 200.265,
+      "rmse": 435.83,
+      "wape": 10.1,
+      "mape": 103.43
+    },
+    "moving_avg_7": {
+      "mae": 500.167,
+      "rmse": 945.564,
+      "wape": 22.39,
+      "mape": 24.53
+    },
+    "test_period": [
+      "2017-06-17",
+      "2017-08-15"
+    ],
+    "train_period": [
+      "2014-01-29",
+      "2017-06-16"
+    ]
+  },
+  "backtest": [
+    {
+      "test_from": "2017-04-26",
+      "test_to": "2017-05-23",
+      "model_wape": 11.3,
+      "naive_lag7_wape": 16.95,
+      "moving_avg_7_wape": 26.07
+    },
+    {
+      "test_from": "2017-05-24",
+      "test_to": "2017-06-20",
+      "model_wape": 10.16,
+      "naive_lag7_wape": 12.45,
+      "moving_avg_7_wape": 23.53
+    },
+    {
+      "test_from": "2017-06-21",
+      "test_to": "2017-07-18",
+      "model_wape": 7.62,
+      "naive_lag7_wape": 10.0,
+      "moving_avg_7_wape": 24.8
+    },
+    {
+      "test_from": "2017-07-19",
+      "test_to": "2017-08-15",
+      "model_wape": 8.27,
+      "naive_lag7_wape": 9.33,
+      "moving_avg_7_wape": 20.22
+    }
+  ],
+  "backtest_mean_model_wape": 9.34
+}
