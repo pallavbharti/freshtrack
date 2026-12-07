@@ -1,4 +1,4 @@
-FROM python:3.12-slim AS build
+FROM python:3.15-slim AS build
 
 ENV PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
 WORKDIR /app
@@ -15,7 +15,7 @@ COPY data ./data
 RUN python scripts/train_model.py --data data/sales.csv --out models/forecast_model.joblib \
  && python scripts/check_model.py models/forecast_model.metrics.json
 
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ARG APP_VERSION=dev
 ENV PATH="/venv/bin:$PATH" \
